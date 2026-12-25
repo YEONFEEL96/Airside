@@ -28,9 +28,9 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.offset
 import androidx.compose.foundation.layout.padding
-import androidx.compose.foundation.layout.requiredSize
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.layout.wrapContentSize
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.Button
 import androidx.compose.material3.ButtonDefaults
@@ -208,7 +208,7 @@ fun OobeScreen(onStart: () -> Unit) {
             .background(pageBg)
             .padding(horizontal = 24.dp),
     ) {
-        Spacer(Modifier.weight(0.9f))
+        Spacer(Modifier.weight(1.0f))
         Column(
             verticalArrangement = Arrangement.spacedBy(8.dp),
         ) {
@@ -287,67 +287,72 @@ fun OobeScreen(onStart: () -> Unit) {
             color = MaterialTheme.colorScheme.onSurface.copy(alpha = 0.68f),
             modifier = Modifier.riseIn(showSubtitle),
         )
-        Spacer(Modifier.weight(1.1f))
+        Spacer(Modifier.weight(0.75f))
         Box(
-            modifier = Modifier
-                .fillMaxWidth()
-                .height(58.dp),
-            contentAlignment = Alignment.Center,
+            modifier = Modifier.fillMaxWidth(),
         ) {
             // Bigger 2D fox popping up flush behind the left edge of "Get started" with blinking eyes + attached irregular wagging tail
             OobePeekingFox(
                 visible = showFox,
                 modifier = Modifier
                     .align(Alignment.TopStart)
-                    .offset(x = (-10).dp, y = (-104).dp),
+                    .offset(x = (-10).dp),
             )
 
-            androidx.compose.animation.AnimatedVisibility(
-                visible = showButton,
-                enter = fadeIn(
-                    animationSpec = tween(durationMillis = 450, easing = EaseInOut),
-                ) + slideInVertically(
-                    animationSpec = tween(durationMillis = 520, easing = EaseInOut),
-                    initialOffsetY = { it / 2 },
-                ),
+            Box(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .padding(top = 104.dp)
+                    .height(58.dp),
+                contentAlignment = Alignment.Center,
             ) {
-                Button(
-                    onClick = onStart,
-                    shape = RoundedCornerShape(50),
-                    colors = ButtonDefaults.buttonColors(
-                        containerColor = ctaContainer,
-                        contentColor = ctaContent,
+                androidx.compose.animation.AnimatedVisibility(
+                    visible = showButton,
+                    enter = fadeIn(
+                        animationSpec = tween(durationMillis = 450, easing = EaseInOut),
+                    ) + slideInVertically(
+                        animationSpec = tween(durationMillis = 520, easing = EaseInOut),
+                        initialOffsetY = { it / 2 },
                     ),
-                    modifier = Modifier
-                        .fillMaxWidth()
-                        .height(58.dp),
                 ) {
-                    Row(
-                        verticalAlignment = Alignment.CenterVertically,
-                        horizontalArrangement = Arrangement.spacedBy(7.dp),
-                        modifier = Modifier.padding(start = 3.dp),
+                    Button(
+                        onClick = onStart,
+                        shape = RoundedCornerShape(50),
+                        colors = ButtonDefaults.buttonColors(
+                            containerColor = ctaContainer,
+                            contentColor = ctaContent,
+                        ),
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .height(58.dp),
                     ) {
-                        Text(
-                            text = stringResource(R.string.btn_start),
-                            style = MaterialTheme.typography.labelLarge.copy(
-                                fontFamily = oobeFont,
-                                fontSize = 17.sp,
-                                fontWeight = if (isKorean) FontWeight.Normal else FontWeight.Bold,
-                                lineHeight = 17.sp,
-                                letterSpacing = (-0.2).sp,
-                                platformStyle = PlatformTextStyle(includeFontPadding = false),
-                                lineHeightStyle = LineHeightStyle(
-                                    alignment = LineHeightStyle.Alignment.Center,
-                                    trim = LineHeightStyle.Trim.Both,
+                        Row(
+                            verticalAlignment = Alignment.CenterVertically,
+                            horizontalArrangement = Arrangement.spacedBy(7.dp),
+                            modifier = Modifier.padding(start = 3.dp),
+                        ) {
+                            Text(
+                                text = stringResource(R.string.btn_start),
+                                style = MaterialTheme.typography.labelLarge.copy(
+                                    fontFamily = oobeFont,
+                                    fontSize = 17.sp,
+                                    fontWeight = if (isKorean) FontWeight.Normal else FontWeight.Bold,
+                                    lineHeight = 17.sp,
+                                    letterSpacing = (-0.2).sp,
+                                    platformStyle = PlatformTextStyle(includeFontPadding = false),
+                                    lineHeightStyle = LineHeightStyle(
+                                        alignment = LineHeightStyle.Alignment.Center,
+                                        trim = LineHeightStyle.Trim.Both,
+                                    ),
                                 ),
-                            ),
-                            modifier = Modifier.offset(y = 0.5.dp),
-                        )
-                        Icon(
-                            imageVector = Lucide.ArrowRight,
-                            contentDescription = null,
-                            modifier = Modifier.size(18.dp),
-                        )
+                                modifier = Modifier.offset(y = 0.5.dp),
+                            )
+                            Icon(
+                                imageVector = Lucide.ArrowRight,
+                                contentDescription = null,
+                                modifier = Modifier.size(18.dp),
+                            )
+                        }
                     }
                 }
             }
@@ -422,7 +427,7 @@ private fun OobePeekingFox(
         label = "oobeFoxTailWag",
     )
 
-    // Slot spans from -104dp above the button to +10dp behind the button's top edge (zero white gap, tail anatomically attached)
+    // Slot spans y = 0..114dp while the button starts at y = 104dp (10dp behind button top -> zero gap, full unclipped ears)
     Box(
         modifier = modifier
             .width(172.dp)
@@ -433,6 +438,7 @@ private fun OobePeekingFox(
         if (popProgress > 0.01f) {
             Box(
                 modifier = Modifier
+                    .wrapContentSize(align = Alignment.TopStart, unbounded = true)
                     .width(172.dp)
                     .height(148.dp)
                     .graphicsLayer {
@@ -446,7 +452,7 @@ private fun OobePeekingFox(
                     contentDescription = null,
                     contentScale = ContentScale.Fit,
                     modifier = Modifier
-                        .requiredSize(148.dp)
+                        .size(148.dp)
                         .offset(x = (-2).dp, y = 0.dp)
                         .graphicsLayer {
                             transformOrigin = TransformOrigin(0.64f, 0.72f)
@@ -454,7 +460,7 @@ private fun OobePeekingFox(
                         },
                 )
                 // Main fox head & neck layer (148dp, flush against button)
-                Box(modifier = Modifier.requiredSize(148.dp)) {
+                Box(modifier = Modifier.size(148.dp)) {
                     Image(
                         painter = painterResource(R.drawable.fox_peek_body_2d),
                         contentDescription = null,
