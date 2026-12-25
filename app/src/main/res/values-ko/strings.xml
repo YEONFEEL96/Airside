@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Airside</string>
+
+    <!-- Common -->
+    <string name="btn_confirm">확인</string>
+    <string name="btn_cancel">취소</string>
+    <string name="btn_back">뒤로</string>
+    <string name="btn_close">닫기</string>
+    <string name="btn_later">나중에 하기</string>
+    <string name="btn_start">시작하기</string>
+    <string name="btn_menu">메뉴</string>
+    <string name="btn_leave">나가기</string>
+    <string name="btn_join">참여</string>
+    <string name="btn_send">전송</string>
+
+    <!-- OOBE -->
+    <string name="oobe_line1">비행 중에도,</string>
+    <string name="oobe_line2_prefix">우리의 대화</string>
+    <string name="oobe_line2_suffix">는</string>
+    <string name="oobe_line3">계속되어야 하니까.</string>
+    <string name="oobe_subtitle">데이터 연결 없이 나누는\n자유로운 그룹 대화</string>
+    <string name="cd_airplane">비행기</string>
+    <string name="cd_speech_balloon">말풍선</string>
+
+    <!-- Permission Guide -->
+    <string name="perm_headline">Airside 사용을 위해\n아래의 권한이 필요해요</string>
+    <string name="perm_section_required">필수 접근 권한</string>
+    <string name="perm_section_optional">선택 접근 권한</string>
+    <string name="perm_bluetooth_title">근처 기기 (블루투스)</string>
+    <string name="perm_bluetooth_desc">주변 친구의 대화방 탐색 및 연결</string>
+    <string name="perm_wifi_title">주변 Wi-Fi 기기</string>
+    <string name="perm_wifi_desc">근처 기기와 대화 및 사진 고속 송수신</string>
+    <string name="perm_location_title">위치</string>
+    <string name="perm_location_desc">블루투스와 Wi-Fi로 주변 기기 탐색 (위치 정보 미수집)</string>
+    <string name="perm_notifications_title">알림</string>
+    <string name="perm_notifications_desc">새 메시지 및 @멘션 알림, 연결 상태 유지</string>
+    <string name="perm_denied_hint">근처 기기와 연결하려면 필수 권한 허용이 필요해요. 팝업이 다시 뜨지 않으면 아래 버튼으로 앱 설정에서 허용해 주세요.</string>
+    <string name="perm_open_settings">앱 설정에서 권한 허용하기</string>
+
+    <!-- Lobby (Boarding Pass) -->
+    <string name="lobby_title">탑승권 발권</string>
+    <string name="lobby_nickname_label">닉네임</string>
+    <string name="lobby_nickname_placeholder">닉네임 입력</string>
+    <string name="lobby_profile_icon">프로필 아이콘</string>
+    <string name="lobby_bg_color">배경 컬러</string>
+    <string name="lobby_create_room">방 만들기</string>
+    <string name="lobby_join_room">방 참여하기</string>
+
+    <!-- Avatar Icons -->
+    <string name="icon_cat">고양이</string>
+    <string name="icon_dog">강아지</string>
+    <string name="icon_rabbit">토끼</string>
+    <string name="icon_bird">새</string>
+    <string name="icon_turtle">거북이</string>
+    <string name="icon_fish">물고기</string>
+    <string name="icon_squirrel">다람쥐</string>
+    <string name="icon_snail">달팽이</string>
+    <string name="icon_rat">생쥐</string>
+    <string name="icon_bug">무당벌레</string>
+    <string name="icon_paw">발바닥</string>
+    <string name="icon_origami">종이학</string>
+    <string name="icon_plane">비행기</string>
+    <string name="icon_luggage">캐리어</string>
+    <string name="icon_camera">카메라</string>
+    <string name="icon_coffee">커피</string>
+
+    <!-- Host Setup -->
+    <string name="host_setup_title">게이트 지정하기</string>
+    <string name="host_gate_name_label">게이트 이름</string>
+    <string name="host_password_label">비밀번호 (비워두면 공개방)</string>
+    <string name="host_open_room">방 열기</string>
+    <string name="default_room_name">%1$s의 방</string>
+    <string name="unnamed_room">이름 없는 방</string>
+
+    <!-- Gate Discovery -->
+    <string name="room_list_title">게이트 탐색</string>
+    <string name="cd_locked_room">잠긴 방</string>
+    <string name="cd_searching_cat">게이트를 찾는 여우</string>
+    <string name="password_label">비밀번호</string>
+    <string-array name="gate_searching_messages">
+        <item>게이트를 찾아보는 중…</item>
+        <item>탑승권을 다시 확인하는 중…</item>
+        <item>전광판을 뚫어져라 쳐다보는 중…</item>
+        <item>출발 터미널이 맞는지\n살펴보는 중…</item>
+        <item>안내 방송에 귀 기울이는 중…</item>
+        <item>분명 이 근처였던 것 같은데\n두리번거리는 중…</item>
+        <item>내 기억이 잘못된 건 아닌가\n돌아보는 중…</item>
+        <item>혹시 친구들이 먼저 탑승한 건 아닌지\n걱정하는 중…</item>
+        <item>게이트 번호가 바뀐 건 아닌지\n의심하는 중…</item>
+        <item>주변 사람들 눈치를\n슬쩍 보는 중…</item>
+        <item>창밖 활주로를 괜히\n한 번 내다보는 중…</item>
+        <item>면세점 쪽으로 잘못 온 건 아닌지\n확인하는 중…</item>
+        <item>아직 아무도 게이트를 안 연 건지\n기다리는 중…</item>
+        <item>여권은 잘 챙겼는지\n주머니를 만져보는 중…</item>
+    </string-array>
+
+    <!-- Chat Room -->
+    <string name="chat_participants_count">%1$d명 참여 중</string>
+    <string name="chat_participants_count_names">%1$d명 참여 중 (%2$s)</string>
+    <string name="chat_input_placeholder">메시지 입력 (@로 멘션)</string>
+    <string name="chat_new_messages">새 대화 %1$d개</string>
+    <string name="cd_scroll_to_bottom">최신 메시지로 이동</string>
+    <string name="cd_attach_photo">사진 첨부</string>
+    <string name="cd_e2ee_info">종단간 암호화 정보</string>
+    <string name="e2ee_dialog_title">대화 암호화됨</string>
+    <string name="e2ee_dialog_body">이 방의 모든 메시지와 사진은 암호화되어 전송됩니다. 친구와 보안 코드가 같으면 동일한 암호화 키를 사용 중입니다.</string>
+    <string name="drawer_participants_count">참가자 %1$d명</string>
+    <string name="badge_me">나</string>
+    <string name="cd_host">방장</string>
+    <string name="mention_alert_title">%1$s 님이 나를 멘션했어요</string>
+
+    <!-- Images -->
+    <string name="image_send_dialog_title">이미지 전송</string>
+    <string name="image_send_dialog_body">압축 전송은 빠르고, 원본 전송은 화질이 유지되는 대신 오래 걸릴 수 있어요.</string>
+    <string name="image_send_compressed">압축 전송</string>
+    <string name="image_send_original">원본 전송</string>
+    <string name="cd_image_preview">이미지 미리보기</string>
+    <string name="cd_image_save">이미지 저장</string>
+    <string name="image_save">저장</string>
+    <string name="image_saving">저장 중…</string>
+    <string name="image_saved">저장됨</string>
+    <string name="toast_image_saved">갤러리에 저장했어요</string>
+    <string name="toast_image_save_failed">이미지를 저장하지 못했어요</string>
+    <string name="cd_image_retry">이미지 재전송</string>
+    <string name="cd_image_failed">전송 실패한 이미지</string>
+    <string name="image_failed_badge">전송 실패</string>
+    <string name="image_failed_text">이미지 전송 실패</string>
+    <string name="cd_image_message">이미지 메시지</string>
+    <string name="cd_image_preview_loading">이미지 미리보기 받는 중</string>
+    <string name="image_receiving_pct">이미지 받는 중 %1$d%%</string>
+    <string name="image_receiving">이미지 받는 중…</string>
+
+    <!-- System Messages & Status -->
+    <string name="status_room_opened">방을 개설했습니다.</string>
+    <string name="status_searching_gates">게이트 탐색 중…</string>
+    <string name="status_connecting_secure">\'%1$s\' 보안 연결 중…</string>
+    <string name="status_image_process_failed">이미지를 처리하지 못했어요</string>
+    <string name="status_no_peers_retry">연결된 친구가 없어 재전송할 수 없어요</string>
+    <string name="status_image_not_found">이미지 파일을 찾을 수 없어요</string>
+    <string name="status_room_closed">방이 닫혔어요 — 대화는 저장되어 있어요</string>
+    <string name="status_disconnected">연결이 종료됐어요</string>
+    <string name="status_key_exchange_failed">보안 키 교환에 실패했어요</string>
+    <string name="status_wrong_password">비밀번호가 틀렸어요</string>
+    <string name="status_crypto_exchange_failed">암호화 키 교환에 실패했어요</string>
+    <string name="status_room_reopened">방을 다시 열었어요</string>
+    <string name="status_rejoining_original">기존 방에 다시 합류하는 중…</string>
+    <string name="status_reconnecting">재연결 중…</string>
+    <string name="status_guest_auth_failed">%1$s 님의 비밀번호 인증 실패</string>
+    <string name="guest_fallback">게스트</string>
+    <string name="status_auth_code">연결 인증 코드: %1$s</string>
+    <string name="status_connect_failed">연결 실패 (%1$d)</string>
+    <string name="status_enable_bluetooth">블루투스를 켜고 다시 시도해 주세요</string>
+    <string name="status_open_room_8007">방 열기 실패 (8007) — 블루투스와 Wi-Fi를 껐다 다시 켜주세요</string>
+    <string name="status_open_room_failed">방 열기 실패: %1$s</string>
+    <string name="status_discover_8007">탐색 실패 (8007) — 블루투스와 Wi-Fi를 껐다 다시 켜주세요</string>
+    <string name="status_discover_failed">탐색 시작 실패: %1$s</string>
+    <string name="status_connect_req_failed">연결 요청 실패: %1$s</string>
+    <string name="sys_user_joined">%1$s 님이 들어왔어요</string>
+    <string name="sys_user_left">%1$s 님이 나갔어요</string>
+    <string name="sys_host_closed">방장이 방을 닫았어요</string>
+    <string name="sys_host_promoted">%1$s 님이 방장이 되었어요</string>
+    <string name="sys_host_lost_reconnecting">방장과 연결이 끊겼어요 — 재연결 시도 중…</string>
+    <string name="sys_reconnected">다시 연결됐어요</string>
+    <string name="sys_entered_room">\'%1$s\'에 들어왔어요</string>
+
+    <!-- Notifications & Service -->
+    <string name="notif_channel_messages">새 메시지</string>
+    <string name="notif_channel_mentions">멘션 알림</string>
+    <string name="notif_channel_mentions_desc">누군가 @닉네임으로 나를 멘션했을 때 알려드려요</string>
+    <string name="notif_channel_connection">연결 유지</string>
+    <string name="notif_service_text">방 연결을 유지하고 있어요</string>
+    <string name="notif_sent_photo">사진을 보냈어요</string>
+</resources>

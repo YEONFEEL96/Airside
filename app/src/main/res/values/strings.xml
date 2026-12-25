@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Airside</string>
+
+    <!-- Common -->
+    <string name="btn_confirm">OK</string>
+    <string name="btn_cancel">Cancel</string>
+    <string name="btn_back">Back</string>
+    <string name="btn_close">Close</string>
+    <string name="btn_later">Maybe later</string>
+    <string name="btn_start">Get started</string>
+    <string name="btn_menu">Menu</string>
+    <string name="btn_leave">Leave</string>
+    <string name="btn_join">Join</string>
+    <string name="btn_send">Send</string>
+
+    <!-- OOBE -->
+    <string name="oobe_line1">Even in the air,</string>
+    <string name="oobe_line2_prefix">our chat</string>
+    <string name="oobe_line2_suffix"></string>
+    <string name="oobe_line3">must go on.</string>
+    <string name="oobe_subtitle">Free group chat with friends\nwithout any data connection</string>
+    <string name="cd_airplane">Airplane</string>
+    <string name="cd_speech_balloon">Speech balloon</string>
+
+    <!-- Permission Guide -->
+    <string name="perm_headline">Airside needs these permissions\nto get started</string>
+    <string name="perm_section_required">Required permissions</string>
+    <string name="perm_section_optional">Optional permissions</string>
+    <string name="perm_bluetooth_title">Nearby devices (Bluetooth)</string>
+    <string name="perm_bluetooth_desc">Find and connect to nearby friends\' chat rooms</string>
+    <string name="perm_wifi_title">Nearby Wi-Fi devices</string>
+    <string name="perm_wifi_desc">Send and receive chats and photos quickly nearby</string>
+    <string name="perm_location_title">Location</string>
+    <string name="perm_location_desc">Used only to discover nearby devices via Bluetooth and Wi-Fi (location is never collected)</string>
+    <string name="perm_notifications_title">Notifications</string>
+    <string name="perm_notifications_desc">New message and @mention alerts, plus connection stability</string>
+    <string name="perm_denied_hint">Required permissions are needed to connect with nearby devices. If no prompt appears, allow them in App Settings below.</string>
+    <string name="perm_open_settings">Allow permissions in App Settings</string>
+
+    <!-- Lobby (Boarding Pass) -->
+    <string name="lobby_title">Boarding Pass</string>
+    <string name="lobby_nickname_label">Nickname</string>
+    <string name="lobby_nickname_placeholder">Enter nickname</string>
+    <string name="lobby_profile_icon">Profile icon</string>
+    <string name="lobby_bg_color">Background color</string>
+    <string name="lobby_create_room">Create room</string>
+    <string name="lobby_join_room">Join room</string>
+
+    <!-- Avatar Icons -->
+    <string name="icon_cat">Cat</string>
+    <string name="icon_dog">Dog</string>
+    <string name="icon_rabbit">Rabbit</string>
+    <string name="icon_bird">Bird</string>
+    <string name="icon_turtle">Turtle</string>
+    <string name="icon_fish">Fish</string>
+    <string name="icon_squirrel">Squirrel</string>
+    <string name="icon_snail">Snail</string>
+    <string name="icon_rat">Mouse</string>
+    <string name="icon_bug">Ladybug</string>
+    <string name="icon_paw">Paw</string>
+    <string name="icon_origami">Origami</string>
+    <string name="icon_plane">Airplane</string>
+    <string name="icon_luggage">Luggage</string>
+    <string name="icon_camera">Camera</string>
+    <string name="icon_coffee">Coffee</string>
+
+    <!-- Host Setup -->
+    <string name="host_setup_title">Assign a Gate</string>
+    <string name="host_gate_name_label">Gate name</string>
+    <string name="host_password_label">Password (optional)</string>
+    <string name="host_open_room">Open room</string>
+    <string name="default_room_name">%1$s\'s room</string>
+    <string name="unnamed_room">Untitled room</string>
+
+    <!-- Gate Discovery -->
+    <string name="room_list_title">Find a Gate</string>
+    <string name="cd_locked_room">Locked room</string>
+    <string name="cd_searching_cat">Fox looking for a gate</string>
+    <string name="password_label">Password</string>
+    <string-array name="gate_searching_messages">
+        <item>Looking for a gate…</item>
+        <item>Double-checking\nthe boarding pass…</item>
+        <item>Staring intently at\nthe departure board…</item>
+        <item>Making sure we\'re in\nthe right terminal…</item>
+        <item>Listening closely to\nthe announcements…</item>
+        <item>Pretty sure it was around here,\nlooking left and right…</item>
+        <item>Wondering if my memory\nis playing tricks on me…</item>
+        <item>Hoping friends didn\'t\nboard without me…</item>
+        <item>Suspecting a last-minute\ngate change…</item>
+        <item>Casually glancing at\nother travelers…</item>
+        <item>Gazing out the window\nat the runway…</item>
+        <item>Checking if I accidentally\nwandered into duty-free…</item>
+        <item>Waiting to see if anyone\nhas opened a gate yet…</item>
+        <item>Patting my pocket to make sure\nmy passport is still there…</item>
+    </string-array>
+
+    <!-- Chat Room -->
+    <string name="chat_participants_count">%1$d in room</string>
+    <string name="chat_participants_count_names">%1$d in room (%2$s)</string>
+    <string name="chat_input_placeholder">Message (@ to mention)</string>
+    <string name="chat_new_messages">%1$d new messages</string>
+    <string name="cd_scroll_to_bottom">Jump to latest messages</string>
+    <string name="cd_attach_photo">Attach photo</string>
+    <string name="cd_e2ee_info">End-to-end encryption info</string>
+    <string name="e2ee_dialog_title">Chat encrypted</string>
+    <string name="e2ee_dialog_body">All messages and photos in this room are encrypted in transit. If your friend\'s security code matches yours, you are using the same encryption key.</string>
+    <string name="drawer_participants_count">%1$d participants</string>
+    <string name="badge_me">Me</string>
+    <string name="cd_host">Host</string>
+    <string name="mention_alert_title">%1$s mentioned you</string>
+
+    <!-- Images -->
+    <string name="image_send_dialog_title">Send image</string>
+    <string name="image_send_dialog_body">Compressed sends faster; Original preserves full quality but may take longer.</string>
+    <string name="image_send_compressed">Compressed</string>
+    <string name="image_send_original">Original</string>
+    <string name="cd_image_preview">Image preview</string>
+    <string name="cd_image_save">Save image</string>
+    <string name="image_save">Save</string>
+    <string name="image_saving">Saving…</string>
+    <string name="image_saved">Saved</string>
+    <string name="toast_image_saved">Saved to gallery</string>
+    <string name="toast_image_save_failed">Could not save image</string>
+    <string name="cd_image_retry">Resend image</string>
+    <string name="cd_image_failed">Failed image</string>
+    <string name="image_failed_badge">Send failed</string>
+    <string name="image_failed_text">Failed to send image</string>
+    <string name="cd_image_message">Image message</string>
+    <string name="cd_image_preview_loading">Loading image preview</string>
+    <string name="image_receiving_pct">Receiving image %1$d%%</string>
+    <string name="image_receiving">Receiving image…</string>
+
+    <!-- System Messages & Status -->
+    <string name="status_room_opened">Opened the room.</string>
+    <string name="status_searching_gates">Searching for gates…</string>
+    <string name="status_connecting_secure">Securing connection to \'%1$s\'…</string>
+    <string name="status_image_process_failed">Could not process image</string>
+    <string name="status_no_peers_retry">No connected friends to resend to</string>
+    <string name="status_image_not_found">Image file not found</string>
+    <string name="status_room_closed">Room closed — chat history is saved</string>
+    <string name="status_disconnected">Connection ended</string>
+    <string name="status_key_exchange_failed">Security key exchange failed</string>
+    <string name="status_wrong_password">Incorrect password</string>
+    <string name="status_crypto_exchange_failed">Encryption key exchange failed</string>
+    <string name="status_room_reopened">Room reopened</string>
+    <string name="status_rejoining_original">Rejoining existing room…</string>
+    <string name="status_reconnecting">Reconnecting…</string>
+    <string name="status_guest_auth_failed">%1$s failed password check</string>
+    <string name="guest_fallback">Guest</string>
+    <string name="status_auth_code">Verification code: %1$s</string>
+    <string name="status_connect_failed">Connection failed (%1$d)</string>
+    <string name="status_enable_bluetooth">Please turn on Bluetooth and try again</string>
+    <string name="status_open_room_8007">Failed to open room (8007) — please toggle Bluetooth and Wi-Fi off and on</string>
+    <string name="status_open_room_failed">Failed to open room: %1$s</string>
+    <string name="status_discover_8007">Discovery failed (8007) — please toggle Bluetooth and Wi-Fi off and on</string>
+    <string name="status_discover_failed">Failed to start discovery: %1$s</string>
+    <string name="status_connect_req_failed">Connection request failed: %1$s</string>
+    <string name="sys_user_joined">%1$s joined the room</string>
+    <string name="sys_user_left">%1$s left the room</string>
+    <string name="sys_host_closed">The host closed the room</string>
+    <string name="sys_host_promoted">%1$s is now the host</string>
+    <string name="sys_host_lost_reconnecting">Lost connection to host — reconnecting…</string>
+    <string name="sys_reconnected">Reconnected</string>
+    <string name="sys_entered_room">Joined \'%1$s\'</string>
+
+    <!-- Notifications & Service -->
+    <string name="notif_channel_messages">New messages</string>
+    <string name="notif_channel_mentions">Mentions</string>
+    <string name="notif_channel_mentions_desc">Notify when someone mentions you with @nickname</string>
+    <string name="notif_channel_connection">Keep connection alive</string>
+    <string name="notif_service_text">Keeping your room connection active</string>
+    <string name="notif_sent_photo">Sent a photo</string>
+</resources>

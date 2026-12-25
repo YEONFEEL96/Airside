@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Airside</string>
+
+    <!-- Common -->
+    <string name="btn_confirm">確認</string>
+    <string name="btn_cancel">キャンセル</string>
+    <string name="btn_back">戻る</string>
+    <string name="btn_close">閉じる</string>
+    <string name="btn_later">あとで</string>
+    <string name="btn_start">はじめる</string>
+    <string name="btn_menu">メニュー</string>
+    <string name="btn_leave">退出</string>
+    <string name="btn_join">参加</string>
+    <string name="btn_send">送信</string>
+
+    <!-- OOBE -->
+    <string name="oobe_line1">空の上でも、</string>
+    <string name="oobe_line2_prefix">みんなの会話</string>
+    <string name="oobe_line2_suffix">は</string>
+    <string name="oobe_line3">続いていくから。</string>
+    <string name="oobe_subtitle">データ通信なしで楽しめる\n自由なグループチャット</string>
+    <string name="cd_airplane">飛行機</string>
+    <string name="cd_speech_balloon">吹き出し</string>
+
+    <!-- Permission Guide -->
+    <string name="perm_headline">Airsideを使うために\n以下の権限が必要です</string>
+    <string name="perm_section_required">必須のアクセス権限</string>
+    <string name="perm_section_optional">任意のアクセス権限</string>
+    <string name="perm_bluetooth_title">付近のデバイス (Bluetooth)</string>
+    <string name="perm_bluetooth_desc">近くの友達のトークルームを検索・接続</string>
+    <string name="perm_wifi_title">付近のWi-Fiデバイス</string>
+    <string name="perm_wifi_desc">近くの端末とメッセージや写真を高速送受信</string>
+    <string name="perm_location_title">位置情報</string>
+    <string name="perm_location_desc">BluetoothとWi-Fiで周囲の端末を検索（位置情報は収集しません）</string>
+    <string name="perm_notifications_title">通知</string>
+    <string name="perm_notifications_desc">新着メッセージ・@メンション通知、接続の維持</string>
+    <string name="perm_denied_hint">近くの端末と接続するには必須権限の許可が必要です。ポップアップが表示されない場合は、下のボタンからアプリ設定で許可してください。</string>
+    <string name="perm_open_settings">アプリ設定で権限を許可する</string>
+
+    <!-- Lobby (Boarding Pass) -->
+    <string name="lobby_title">搭乗券の発券</string>
+    <string name="lobby_nickname_label">ニックネーム</string>
+    <string name="lobby_nickname_placeholder">ニックネームを入力</string>
+    <string name="lobby_profile_icon">プロフィールアイコン</string>
+    <string name="lobby_bg_color">背景カラー</string>
+    <string name="lobby_create_room">ルームを作る</string>
+    <string name="lobby_join_room">ルームに参加</string>
+
+    <!-- Avatar Icons -->
+    <string name="icon_cat">ねこ</string>
+    <string name="icon_dog">いぬ</string>
+    <string name="icon_rabbit">うさぎ</string>
+    <string name="icon_bird">とり</string>
+    <string name="icon_turtle">かめ</string>
+    <string name="icon_fish">さかな</string>
+    <string name="icon_squirrel">りす</string>
+    <string name="icon_snail">かたつむり</string>
+    <string name="icon_rat">ねずみ</string>
+    <string name="icon_bug">てんとうむし</string>
+    <string name="icon_paw">にくきゅう</string>
+    <string name="icon_origami">おりづる</string>
+    <string name="icon_plane">ひこうき</string>
+    <string name="icon_luggage">スーツケース</string>
+    <string name="icon_camera">カメラ</string>
+    <string name="icon_coffee">コーヒー</string>
+
+    <!-- Host Setup -->
+    <string name="host_setup_title">ゲートを指定</string>
+    <string name="host_gate_name_label">ゲート名</string>
+    <string name="host_password_label">パスワード（空欄で公開ルーム）</string>
+    <string name="host_open_room">ルームを開く</string>
+    <string name="default_room_name">%1$sのルーム</string>
+    <string name="unnamed_room">無題のルーム</string>
+
+    <!-- Gate Discovery -->
+    <string name="room_list_title">ゲートを探す</string>
+    <string name="cd_locked_room">ロックされたルーム</string>
+    <string name="cd_searching_cat">ゲートを探しているきつね</string>
+    <string name="password_label">パスワード</string>
+    <string-array name="gate_searching_messages">
+        <item>ゲートを探しています…</item>
+        <item>搭乗券をもう一度確認中…</item>
+        <item>案内板をじっと見つめています…</item>
+        <item>出発ターミナルが合っているか\n確認中…</item>
+        <item>場内アナウンスに\n耳を澄ませています…</item>
+        <item>たしかこの辺りだったはず…\nきょろきょろ中</item>
+        <item>自分の記憶違いじゃないか\n思い返しています…</item>
+        <item>友達が先に搭乗していないか\nそわそわ中…</item>
+        <item>ゲート番号が変わったのではと\n疑っています…</item>
+        <item>周りの人の様子を\nちらっとうかがっています…</item>
+        <item>なんとなく窓の外の\n滑走路を眺めています…</item>
+        <item>免税店の方に迷い込んでいないか\n確認中…</item>
+        <item>まだ誰もゲートを開いていないのか\n待っています…</item>
+        <item>パスポートを忘れていないか\nポケットを確認中…</item>
+    </string-array>
+
+    <!-- Chat Room -->
+    <string name="chat_participants_count">%1$d人が参加中</string>
+    <string name="chat_participants_count_names">%1$d人が参加中 (%2$s)</string>
+    <string name="chat_input_placeholder">メッセージを入力 (@でメンション)</string>
+    <string name="chat_new_messages">新着メッセージ %1$d件</string>
+    <string name="cd_scroll_to_bottom">最新メッセージへ移動</string>
+    <string name="cd_attach_photo">写真を添付</string>
+    <string name="cd_e2ee_info">エンドツーエンド暗号化の情報</string>
+    <string name="e2ee_dialog_title">チャットは暗号化されています</string>
+    <string name="e2ee_dialog_body">このルームのすべてのメッセージと写真は暗号化されて送信されます。友達とセキュリティコードが一致していれば、同じ暗号化キーを使用しています。</string>
+    <string name="drawer_participants_count">参加者 %1$d人</string>
+    <string name="badge_me">自分</string>
+    <string name="cd_host">ホスト</string>
+    <string name="mention_alert_title">%1$s さんがあなたをメンションしました</string>
+
+    <!-- Images -->
+    <string name="image_send_dialog_title">画像を送信</string>
+    <string name="image_send_dialog_body">圧縮送信は速く、オリジナル送信は高画質ですが時間がかかることがあります。</string>
+    <string name="image_send_compressed">圧縮送信</string>
+    <string name="image_send_original">オリジナル</string>
+    <string name="cd_image_preview">画像プレビュー</string>
+    <string name="cd_image_save">画像を保存</string>
+    <string name="image_save">保存</string>
+    <string name="image_saving">保存中…</string>
+    <string name="image_saved">保存済み</string>
+    <string name="toast_image_saved">ギャラリーに保存しました</string>
+    <string name="toast_image_save_failed">画像を保存できませんでした</string>
+    <string name="cd_image_retry">画像を再送信</string>
+    <string name="cd_image_failed">送信に失敗した画像</string>
+    <string name="image_failed_badge">送信失敗</string>
+    <string name="image_failed_text">画像の送信に失敗しました</string>
+    <string name="cd_image_message">画像メッセージ</string>
+    <string name="cd_image_preview_loading">画像プレビューを受信中</string>
+    <string name="image_receiving_pct">画像を受信中 %1$d%%</string>
+    <string name="image_receiving">画像を受信中…</string>
+
+    <!-- System Messages & Status -->
+    <string name="status_room_opened">ルームを開設しました。</string>
+    <string name="status_searching_gates">ゲートを検索中…</string>
+    <string name="status_connecting_secure">「%1$s」に安全に接続中…</string>
+    <string name="status_image_process_failed">画像を処理できませんでした</string>
+    <string name="status_no_peers_retry">接続中の友達がいないため再送信できません</string>
+    <string name="status_image_not_found">画像ファイルが見つかりません</string>
+    <string name="status_room_closed">ルームが閉じられました — トーク履歴は保存されています</string>
+    <string name="status_disconnected">接続が終了しました</string>
+    <string name="status_key_exchange_failed">セキュリティキーの交換に失敗しました</string>
+    <string name="status_wrong_password">パスワードが正しくありません</string>
+    <string name="status_crypto_exchange_failed">暗号化キーの交換に失敗しました</string>
+    <string name="status_room_reopened">ルームを再度開きました</string>
+    <string name="status_rejoining_original">既存のルームに再合流中…</string>
+    <string name="status_reconnecting">再接続中…</string>
+    <string name="status_guest_auth_failed">%1$s さんのパスワード認証に失敗しました</string>
+    <string name="guest_fallback">ゲスト</string>
+    <string name="status_auth_code">認証コード: %1$s</string>
+    <string name="status_connect_failed">接続に失敗しました (%1$d)</string>
+    <string name="status_enable_bluetooth">Bluetoothをオンにしてもう一度お試しください</string>
+    <string name="status_open_room_8007">ルームを開けません (8007) — BluetoothとWi-Fiを一度オフにして再度オンにしてください</string>
+    <string name="status_open_room_failed">ルームを開けません: %1$s</string>
+    <string name="status_discover_8007">検索に失敗しました (8007) — BluetoothとWi-Fiを一度オフにして再度オンにしてください</string>
+    <string name="status_discover_failed">検索を開始できません: %1$s</string>
+    <string name="status_connect_req_failed">接続リクエストに失敗しました: %1$s</string>
+    <string name="sys_user_joined">%1$s さんが参加しました</string>
+    <string name="sys_user_left">%1$s さんが退出しました</string>
+    <string name="sys_host_closed">ホストがルームを閉じました</string>
+    <string name="sys_host_promoted">%1$s さんがホストになりました</string>
+    <string name="sys_host_lost_reconnecting">ホストとの接続が切れました — 再接続中…</string>
+    <string name="sys_reconnected">再接続しました</string>
+    <string name="sys_entered_room">「%1$s」に参加しました</string>
+
+    <!-- Notifications & Service -->
+    <string name="notif_channel_messages">新着メッセージ</string>
+    <string name="notif_channel_mentions">メンション通知</string>
+    <string name="notif_channel_mentions_desc">@ニックネームでメンションされたときに通知します</string>
+    <string name="notif_channel_connection">接続の維持</string>
+    <string name="notif_service_text">ルームの接続を維持しています</string>
+    <string name="notif_sent_photo">写真を送信しました</string>
+</resources>
