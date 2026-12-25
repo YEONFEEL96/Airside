@@ -12,6 +12,7 @@ Thumbs.db
 .cxx/
 *.jks
 *.keystore
+keystore.properties
 *.apk
 *.aab
 *.hprof
