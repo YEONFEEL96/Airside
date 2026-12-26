@@ -51,6 +51,13 @@
 
 ## 자주 묻는 질문 (Q&A)
 
+### Q. 어떤 기기에서 동작하나요? (동작 조건)
+Airside는 Android 8.0 (API 26) 이상에서 실행되며 오프라인 탐색과 전송에 Google [Nearby Connections](https://developers.google.com/nearby/connections/overview)를 사용하므로 Google 모바일 서비스(GMS)가 필요합니다.
+- 일반 안드로이드 단말기: 삼성, 구글 픽셀, 모토로라 등 대부분의 Android 스마트폰에서 정상 동작합니다.
+- GMS를 지원하는 중국 제조사 단말기: 샤오미, 오포, 비보 등 GMS가 활성화된 기기에서도 동작합니다.
+- 화웨이 등 GMS 미지원 기기: GMS(Google Play 서비스)가 없는 화웨이 단말기에서는 주변 기기 탐색 및 연결이 작동하지 않을 수 있습니다.
+- 최근 중국 단말기 APK 설치 제한 참고: 최근 출시되거나 업데이트된 중국 안드로이드 단말기에서는 자체 서명(self-signed) APK 설치가 차단되며 개발자 인증서 없음 등의 경고가 표시되는 경우가 있습니다. 설치가 막힐 경우 기기의 설치 보안 설정을 확인하거나 PC에서 `adb install`로 설치해 보시고, 관련 정책은 [Android 개발자 인증 공식 발표](https://android-developers.googleblog.com/2026/06/android-developer-verification.html) 및 [공식 안내 문서](https://developer.android.com/developer-verification)를 참고해 주세요.
+
 ### Q. 어떤 언어를 지원하나요?
 기기 시스템 언어에 따라 한국어, 영어, 일본어를 자동 지원하며, 그 외 언어 환경에서는 영어로 표시됩니다.
 

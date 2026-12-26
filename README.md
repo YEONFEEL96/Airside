@@ -51,6 +51,13 @@ Download the latest signed Android APK directly from the [GitHub Releases](https
 
 ## Q&A
 
+### Q. Which devices are supported, and what are the requirements?
+Airside runs on Android 8.0 (API 26) or higher and uses Google [Nearby Connections](https://developers.google.com/nearby/connections/overview) for offline discovery and transfer, so Google Mobile Services (GMS) is required.
+- Supported: Most Android phones with GMS, including Samsung, Google Pixel, Motorola, and others.
+- Chinese brand devices with GMS: Xiaomi, OPPO, vivo, and similar devices work as long as GMS is enabled.
+- Huawei devices without GMS: Devices that do not include Google Play Services may not be able to discover or connect to nearby rooms.
+- Sideloading note on recent Chinese devices: Some recent Chinese Android devices and updated Android security policies restrict installing self-signed APKs directly (for example showing a missing developer certificate message). If direct installation is blocked on your phone, check your device's installation security settings, install via `adb install`, or refer to the [Android Developer Verification announcement](https://android-developers.googleblog.com/2026/06/android-developer-verification.html) and [official documentation](https://developer.android.com/developer-verification).
+
 ### Q. What languages are supported?
 Airside supports English, Korean, and Japanese automatically based on your device's system language (all other locales default to English).
 
