@@ -1,6 +1,6 @@
 # Airside
 
-[English](README.md) | 한국어
+[English](README.md) | 한국어 | [日本語](README.ja.md)
 
 데이터 연결이나 인터넷 없이 비행기 모드에서도 Bluetooth와 Wi-Fi만으로 주변 친구들과 그룹 채팅 및 사진 전송을 할 수 있는 Android 오프라인 메신저입니다.
 

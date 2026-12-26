@@ -1,6 +1,6 @@
 # Airside
 
-English | [한국어](README.ko.md)
+English | [한국어](README.ko.md) | [日本語](README.ja.md)
 
 Offline peer-to-peer group chat for Android, designed for flights, tunnels, camping trips, and anywhere without cellular or internet connectivity.
 
