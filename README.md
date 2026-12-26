@@ -78,6 +78,11 @@ Yes. Turn on Airplane Mode, then enable Bluetooth and Wi-Fi (without joining any
 - End-to-end encryption verification code dialog and participant drawer
 - Local chat history stored on your device
 
+### Q. How far apart can devices be?
+- Indoors or inside an airplane cabin: Usually around 10 to 30 meters, depending on seats, walls, and surrounding interference.
+- Outdoors with a clear line of sight: Up to roughly 50 to 100 meters once connected over Wi-Fi Direct.
+- For initial discovery when joining a room, staying within about 10 to 20 meters of the host works most reliably.
+
 ### Q. How many people can join a single group?
 Airside does not enforce a hard software limit. Because it uses a star topology (`P2P_STAR`) over Bluetooth and Wi-Fi Direct where one host relays messages to guests, typical Android hardware handles around 5 to 8 simultaneous participants reliably depending on the host device's radio hardware and surrounding interference.
 
